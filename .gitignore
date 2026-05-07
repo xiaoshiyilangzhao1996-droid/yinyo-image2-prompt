@@ -1,0 +1,10 @@
+*.pyc
+__pycache__
+.DS_Store
+node_modules
+pk-prompts.json
+pk2-prompts.json
+pk-test-cases.json
+test-prompts-v2.json
+retry-failed.py
+generate-test-images.py
