@@ -1,0 +1,50 @@
+[
+  {
+    "id": "PK1",
+    "scene": "Pixar 3D角色",
+    "description": "一只穿宇航服的柴犬站在月球上",
+    "original": "Full-body 3D caricature of a Shiba Inu wearing a spacesuit standing on the moon, in Pixar/DreamWorks style, featuring expressive large eyes, slightly oversized head, and subtly exaggerated facial features. Realistic skin with soft subsurface scattering, detailed fur, and a gentle warm smile. Smooth polished surfaces with subtle fabric texture on spacesuit. Dynamic pose showing personality, with full body visible and balanced proportions. Soft ambient lighting, warm reddish-orange gradient background. Cinematic quality, high detail, vibrant yet natural colors, stylized charm with balanced realism.",
+    "skill": "A cute 3D animated Shiba Inu wearing a spacesuit, standing proudly on the moon surface. Pixar style, warm bright lighting.",
+    "our_template": "D2-极简"
+  },
+  {
+    "id": "PK2",
+    "scene": "Pixar 3D角色",
+    "description": "一个可爱的小女孩抱着一只大橘猫",
+    "original": "3D caricature portrait of a cute little girl hugging a big orange tabby cat, Pixar/DreamWorks style — expressive eyes, slightly oversized head, exaggerated ears & nose, realistic skin shading with soft subsurface scattering, detailed hair, gentle warm smile, smooth polished materials, subtle fabric texture, soft ambient lighting, warm reddish-orange gradient background — balanced realism and stylized charm.",
+    "skill": "A 3D Pixar-style little girl hugging a big orange tabby cat, both with happy expressions.\nThe girl has rosy cheeks and messy pigtails, the cat looks content with half-closed eyes.\nClean warm-toned living room background, soft warm lighting.",
+    "our_template": "D1-标准"
+  },
+  {
+    "id": "PK3",
+    "scene": "概念插画-节日卡片",
+    "description": "一张温馨的圣诞贺卡，圣诞老人坐在壁炉旁看书，旁边有一只打瞌睡的猫",
+    "original": "Create a heartwarming Christmas card illustration. Scene: Santa Claus sitting by a cozy fireplace reading a book, with a sleepy tabby cat curled up beside him. Warm golden firelight illuminates the room, stockings hang on the mantle, snow visible through the frosted window. The scene suggests peace and quiet joy. Mood: cozy, warm, nostalgic. Style: Soft watercolor illustration, gentle warm lighting, textured paper feel, intimate close-up composition, storybook quality. Include ONLY this text: \"Merry Christmas\"",
+    "skill": "Christmas card illustration: Santa Claus sitting in a cozy armchair by the fireplace reading a book, a sleepy tabby cat curled up on the rug beside him.\nWarm golden firelight, peaceful and nostalgic mood.\nStyle: soft watercolor, storybook quality.\n\nInclude ONLY this text: \"Merry Christmas\"",
+    "our_template": "K1-场景卡片"
+  },
+  {
+    "id": "PK4",
+    "scene": "概念插画-故事场景",
+    "description": "一座被藤蔓覆盖的废弃古堡，月光穿过云层照在塔楼上",
+    "original": "A moody gothic illustration of an abandoned castle covered in thick ivy and creeping vines. Moonlight breaks through dark clouds, casting a silver beam onto the highest tower. Broken windows hint at forgotten stories within. Wildflowers push through cracked stone steps. An owl perches silently on a weathered gargoyle. Mood: mysterious, hauntingly beautiful. Style: Dark fantasy illustration, atmospheric moonlight, textured brushwork, cinematic composition.",
+    "skill": "A dark fantasy illustration of an abandoned castle covered in thick ivy and creeping vines.\nMoonlight breaks through dark clouds, casting a silver beam onto the highest tower.\nMood: mysterious, hauntingly beautiful.",
+    "our_template": "K2-故事场景"
+  },
+  {
+    "id": "PK5",
+    "scene": "App UI",
+    "description": "一个冥想App的首页，深色主题",
+    "original": "A high-fidelity mobile app screenshot, iPhone 15 Pro frame, vertical aspect ratio. The screen shows a meditation app with the following layout: Top: status bar, Header: \"ZenFlow\" in elegant serif font, Main: a calming nature animation with breathing circle taking 70% of the screen, Below: session cards (\"Morning Calm\" 10min, \"Deep Sleep\" 20min, \"Focus Flow\" 15min), Bottom: tab bar with 4 icons. Design language: deep navy and soft lavender, rounded corners, subtle gradients, minimal icons, dark mode.",
+    "skill": "A high-fidelity mobile app screenshot, iPhone 15 Pro frame, vertical 9:19.5 aspect ratio.\nThe screen shows a meditation app with the following layout:\n- Top: status bar (9:41, 100% battery, full signal)\n- Header: app name \"ZenFlow\" in elegant serif font, profile icon on the right\n- Main: a calming breathing circle animation taking 60% of the screen\n- Below: session cards (\"Morning Calm\" 10min, \"Deep Sleep\" 20min, \"Focus Flow\" 15min)\n- Bottom: tab bar with 4 icons (home / explore / stats / profile)\nDesign language: deep navy (#1a1a2e) and soft lavender (#e0d4f5), rounded corners (16px), subtle gradients, system font, dark mode.\nRender the screen pixel-perfect, all text fully legible.",
+    "our_template": "E-AppUI"
+  },
+  {
+    "id": "PK6",
+    "scene": "Logo设计",
+    "description": "一个环保品牌的极简Logo，品牌名EcoLeaf",
+    "original": "Design a minimalist logo for \"EcoLeaf\", an eco-friendly brand. The logo features a stylized leaf shape integrated with the letter E. Clean geometric lines, single continuous stroke weight. Color: forest green (#2D5016) on white background. The leaf form should feel organic yet precise, suggesting sustainability and growth. No gradients, no shadows, perfectly symmetrical. Output as a centered logo mark with the brand name below in clean sans-serif.",
+    "skill": "Design a minimalist logo for \"EcoLeaf\", an eco-friendly brand.\nCore concept: a stylized leaf shape integrated with the letter E.\nStyle: clean geometric lines, single continuous stroke weight, organic yet precise.\nColor: forest green (#2D5016) on pure white background.\nLayout: centered logo mark with brand name \"EcoLeaf\" below in clean sans-serif.\nNo gradients, no shadows, perfectly symmetrical. Vector-quality output.",
+    "our_template": "G-Logo"
+  }
+]

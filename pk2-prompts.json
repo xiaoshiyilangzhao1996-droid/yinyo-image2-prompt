@@ -1,0 +1,23 @@
+[
+  {
+    "id": "PK1",
+    "scene": "Pixar 3D角色",
+    "description": "一只穿宇航服的柴犬站在月球上",
+    "original": "Full-body 3D caricature of a Shiba Inu wearing a spacesuit standing on the moon, in Pixar/DreamWorks style, featuring expressive large eyes, slightly oversized head, and subtly exaggerated facial features. Realistic skin with soft subsurface scattering, detailed fur, and a gentle warm smile. Smooth polished surfaces with subtle fabric texture on spacesuit. Dynamic pose showing personality, with full body visible and balanced proportions. Soft ambient lighting, warm reddish-orange gradient background. Cinematic quality, high detail, vibrant yet natural colors, stylized charm with balanced realism.",
+    "skill": "A 3D Pixar-style Shiba Inu wearing a spacesuit, standing proudly on the moon surface with one paw raised.\nLarge expressive eyes with a happy determined expression, fluffy cheeks, floppy ears perking up.\nDetailed white and tan fur with stray strands, spacesuit has NASA-style patches and a shiny glass helmet.\nClean starry space background with Earth visible, soft warm lighting, shallow depth of field."
+  },
+  {
+    "id": "PK2",
+    "scene": "Pixar 3D角色",
+    "description": "一个可爱的小女孩抱着一只大橘猫",
+    "original": "3D caricature portrait of a cute little girl hugging a big orange tabby cat, Pixar/DreamWorks style — expressive eyes, slightly oversized head, exaggerated ears & nose, realistic skin shading with soft subsurface scattering, detailed hair, gentle warm smile, smooth polished materials, subtle fabric texture, soft ambient lighting, warm reddish-orange gradient background — balanced realism and stylized charm.",
+    "skill": "A 3D Pixar-style little girl hugging a big fluffy orange tabby cat, both radiating pure happiness.\nThe girl has large sparkling eyes, rosy round cheeks, messy pigtails with loose strands, a wide delighted smile.\nShe wears a cozy oversized pastel sweater, the cat has half-closed content eyes and a purring expression with soft detailed fur.\nClean warm-toned living room background, soft golden lighting, shallow depth of field."
+  },
+  {
+    "id": "PK6",
+    "scene": "Logo设计",
+    "description": "一个环保品牌的极简Logo，品牌名EcoLeaf",
+    "original": "Design a minimalist logo for \"EcoLeaf\", an eco-friendly brand. The logo features a stylized leaf shape integrated with the letter E. Clean geometric lines, single continuous stroke weight. Color: forest green (#2D5016) on white background. The leaf form should feel organic yet precise, suggesting sustainability and growth. No gradients, no shadows, perfectly symmetrical. Output as a centered logo mark with the brand name below in clean sans-serif.",
+    "skill": "Design a minimalist logo for \"EcoLeaf\", an eco-friendly brand.\n\nConcept: a stylized leaf shape naturally integrated with the letter E, suggesting sustainability and growth.\nBrand personality: clean, trustworthy, earth-conscious.\n\nVisual specs:\n- Color: forest green (#2D5016) on pure white background\n- Shape: symmetrical, organic yet geometric lines\n- Weight: single continuous stroke, thin to medium\n- Layout: centered logo mark with brand name \"EcoLeaf\" below in clean sans-serif\n\nConstraints: no gradients, no shadows, no 3D effects, no watermarks,\nscalable from favicon to billboard, original and non-infringing."
+  }
+]

@@ -1,0 +1,299 @@
+[
+  {
+    "id": "A1-sailor",
+    "scene": "写实摄影-场景人像",
+    "template": "A1",
+    "description": "渔船上的老水手，纪录片风格",
+    "original": "Create a photorealistic candid photograph of an elderly sailor standing on a small fishing boat. He has weathered skin with visible wrinkles, pores, and sun texture, and a few faded traditional sailor tattoos on his arms. He is calmly adjusting a net while his dog sits nearby on the deck. Shot like a 35mm film photograph, medium close-up at eye level, using a 50mm lens. Soft coastal daylight, shallow depth of field, subtle film grain, natural color balance. The image should feel honest and unposed, with real skin texture, worn materials, and everyday detail. No glamorization, no heavy retouching.",
+    "skill": "Create a photorealistic candid photograph of an elderly sailor with weathered skin, visible wrinkles, pores, and sun texture, and a few faded traditional sailor tattoos on his arms. He is calmly adjusting a net while his dog sits nearby on the deck, standing on a small fishing boat at the coast. Shot like a 35mm film photograph, medium close-up at eye level, using a 50mm lens, f/1.4 aperture. Soft coastal daylight from camera left, 5600K daylight color temperature. Shallow depth of field, subtle film grain, natural color balance. The image should feel honest and unposed, with real skin texture, worn materials, and everyday detail. No glamorization, no heavy retouching, no studio polish. Constraints: exactly 2 characters (man and dog), no extra people.",
+    "quality": "high"
+  },
+  {
+    "id": "A1-street",
+    "scene": "写实摄影-街拍",
+    "template": "A1",
+    "description": "东京雨夜霓虹街拍",
+    "original": "A young woman walking alone through a rain-soaked Tokyo alley at night. Neon signs reflect off wet pavement. She holds a transparent umbrella, wearing a long coat. Shot on 35mm film, Kodak Portra 400, shallow depth of field. Cinematic and moody, the scene captures the quiet beauty of solitude in a bustling city.",
+    "skill": "A young woman walking alone through a rain-soaked Tokyo alley at night, neon signs reflecting off wet pavement. She holds a transparent umbrella, wearing a long coat. Shot on 35mm film, Kodak Portra 400, 50mm lens, f/2 aperture, eye level. Neon lights from camera right, 3200K warm mixed with cool blue neon, wet reflections on pavement. Shallow depth of field, cinematic and moody. The scene captures the quiet beauty of solitude in a bustling city. Style: editorial street photography.",
+    "quality": "high"
+  },
+  {
+    "id": "A2-studio",
+    "scene": "写实摄影-棚拍人像",
+    "template": "A2",
+    "description": "Rembrandt光影人像",
+    "original": "A cinematic portrait of a young woman in her early 20s with East Asian features, captured in close-up against a pure black background. Rembrandt lighting from the upper left, creating a triangle of light on the shadowed side of her face. Her skin appears luminous with subtle pores and natural texture. Soft vignette draws focus to her eyes. Shot with an 85mm lens at f/2, ISO 200, fine-grain film texture. The mood is contemplative and intimate, with a natural head tilt conveying quiet confidence.",
+    "skill": "A cinematic portrait of a young woman in her early 20s with East Asian features, captured in close-up against a pure black background. Rembrandt lighting from the upper left, creating a triangle of light on the shadowed side of her face, shadow-to-highlight ratio approximately 4:1, shadow falloff gradual. Her skin appears luminous with subtle pores and natural texture. Soft vignette draws focus to her eyes. Shot with an 85mm lens at f/2, ISO 200, fine-grain film texture. The mood is contemplative and intimate, with a natural head tilt conveying quiet confidence. Constraints: no jewelry, no makeup, no text.",
+    "quality": "high"
+  },
+  {
+    "id": "A2-elderly",
+    "scene": "写实摄影-棚拍人像",
+    "template": "A2",
+    "description": "高对比单色人像",
+    "original": "A dramatic black and white close-up portrait of a weathered old fisherman, high contrast with deep blacks and bright whites. His face is deeply lined with age and experience, wearing a worn wool cap. Side lighting emphasizes every wrinkle and pore. Shot on Ilford HP5 Plus, 85mm lens. The image conveys decades of hard work and quiet dignity.",
+    "skill": "A dramatic black and white close-up portrait of a weathered old fisherman, high contrast with deep blacks and bright whites. His face is deeply lined with age and experience, wearing a worn wool cap. Side lighting from camera left emphasizes every wrinkle and pore, Rembrandt triangle visible, shadow ratio 8:1. Shot on Ilford HP5 Plus 400, 85mm lens, f/2.8, studio setting, dark seamless background. The image conveys decades of hard work and quiet dignity. Constraints: no other people, no background elements.",
+    "quality": "high"
+  },
+  {
+    "id": "A3-iphone",
+    "scene": "写实摄影-iPhone街拍",
+    "template": "A简洁模式",
+    "description": "Apple Park iPhone快照",
+    "original": "Amateur iPhone photo at Apple Park during the iPhone 20 keynote, Tim Cook presenting on stage. Shot from the crowd at a distance",
+    "skill": "Amateur iPhone photo at Apple Park during the iPhone 20 keynote, Tim Cook presenting on stage. Shot from the crowd at a distance, natural indoor stage lighting, no flash. The image should look like a very authentic life slice captured by someone in the audience.",
+    "quality": "high"
+  },
+  {
+    "id": "A3-raw",
+    "scene": "写实摄影-纪实",
+    "template": "A简洁模式",
+    "description": "地铁站通勤者RAW质感",
+    "original": "A raw-style photograph of a person standing alone in a dimly lit underground metro station, shot on Leica M11 with a 35mm lens at f/4. Slight motion blur on a passing train, shallow depth of field, and minimal editing. The mood is quiet and introspective, with warm ambient light and muted earth tones",
+    "skill": "A raw-style photograph of a person standing alone in a dimly lit underground metro station, shot on Leica M11 with a 35mm lens at f/4. Slight motion blur on a passing train, shallow depth of field, minimal editing. Warm ambient light, muted earth tones, 3200K color temperature. The mood is quiet and introspective. Constraints: single figure only, no crowds.",
+    "quality": "high"
+  },
+  {
+    "id": "B1-product",
+    "scene": "产品Mockup-电商",
+    "template": "B",
+    "description": "护肤精华液产品图",
+    "original": "A high-resolution product photograph of a luxurious face serum in a frosted glass bottle with a gold dropper cap, placed on a white marble surface. Soft natural light from the left creates gentle shadows. Background is a clean gradient from light gray to white. Focus stacking for front-to-back sharpness, studio product photography on a white seamless background.",
+    "skill": "A high-resolution studio product photograph of a luxurious face serum in a frosted glass bottle with a gold dropper cap, placed on a white marble surface. Soft natural light from the left creates gentle shadows, front-to-back focus stacking for edge-to-edge sharpness. Background: clean gradient from light gray to white. Style: studio-product, commercial e-commerce photography. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "B1-extract",
+    "scene": "产品Mockup-产品提取",
+    "template": "B",
+    "description": "白色无线耳机透明背景",
+    "original": "Studio product photo of wireless earbuds in a white case, perfectly lit with soft directional lighting. Pure white background, no shadows. Clean, sharp, centered. The case is open showing both earbuds inside. Glossy white finish, modern and minimal design.",
+    "skill": "Studio product photo of wireless earbuds in a white case, perfectly lit with soft directional lighting from camera left, 45-degree angle. Pure white background, no shadows, no reflections. Clean, sharp, centered composition. The case is open showing both earbuds inside. Glossy white finish, modern and minimal design. Style: studio-product, e-commerce product extraction. Quality: high. Constraints: no other objects, no text, no logos.",
+    "quality": "high"
+  },
+  {
+    "id": "B2-scene",
+    "scene": "产品Mockup-场景图",
+    "template": "B",
+    "description": "咖啡豆场景图",
+    "original": "A photorealistic close-up of roasted coffee beans arranged on a dark wooden surface, a ceramic cup of espresso beside them. Warm morning light from a window. Shallow depth of field, the beans in sharp focus while the cup is softly blurred. Cozy artisanal coffee shop atmosphere.",
+    "skill": "A photorealistic close-up of roasted coffee beans arranged on a dark wooden surface, a ceramic cup of espresso beside them. Warm morning light from a window at camera right, 4500K color temperature. Shallow depth of field at f/2.8, the beans in sharp focus while the cup is softly blurred. Cozy artisanal coffee shop atmosphere, editorial-magazine style. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "C1-villeneuve",
+    "scene": "电影质感-科幻",
+    "template": "C",
+    "description": "Denis Villeneuve科幻感",
+    "original": "Generate a cinematic portrait of a solitary figure standing in an intense orange-to-red gradient environment. Strong silhouette lighting from behind, deep shadow contrast, reflective glossy floor mirroring the figure. Symmetrical composition, minimal set design, no background clutter. The mood is contemplative and powerful, like a still from a Denis Villeneuve film. Aspect ratio 16:9.",
+    "skill": "A cinematic still from an imaginary sci-fi drama film, shot on Kodak Vision3 500T 35mm film stock. A solitary figure standing in an intense orange-to-red gradient environment, strong silhouette lighting from behind, deep shadow contrast, reflective glossy floor mirroring the figure. Symmetrical composition, minimal set design, no background clutter. Color palette: orange-to-red gradient with teal shadow undertones, slight halation around bright areas, organic film grain, anamorphic 2.39:1 widescreen aspect ratio. Camera: 40mm lens at f/2, deep focus. Mood: contemplative and powerful, inspired by Denis Villeneuve.",
+    "quality": "high"
+  },
+  {
+    "id": "C1-noir",
+    "scene": "电影质感-Noir",
+    "template": "C",
+    "description": "黑色电影侦探",
+    "original": "A cinematic film noir photograph of a detective in a trench coat standing under a single streetlight in a foggy alley. High contrast black and white, deep shadows, dramatic overhead light creating a pool of illumination. Venetian blind shadows across the brick wall behind him. Moody, mysterious, like a still from a 1940s crime film.",
+    "skill": "A cinematic still from an imaginary noir thriller, shot on Kodak Double-X 5222 black-and-white film stock. A detective in a trench coat standing under a single streetlight in a foggy alley. High contrast, deep shadows, dramatic overhead light creating a pool of illumination. Venetian blind shadows across the brick wall behind him. Camera: 50mm lens at f/1.4, shallow depth of field. Anamorphic 2.39:1 widescreen, heavy vignetting, fine organic film grain. Mood: mysterious and tense, inspired by 1940s classic noir.",
+    "quality": "high"
+  },
+  {
+    "id": "C2-warm",
+    "scene": "电影质感-温暖",
+    "template": "C",
+    "description": "Wabi-sabi温暖电影",
+    "original": "A cinematic photograph of an elderly woman sitting by a rain-streaked window in a traditional Japanese room. Soft diffused light, muted earth tones, wabi-sabi aesthetic. She is reading a letter, her weathered hands visible. Intimate, quiet, contemplative mood. The composition has generous negative space.",
+    "skill": "A cinematic still from an imaginary wabi-sabi drama film, shot on Kodak Vision3 200T film stock. An elderly woman sitting by a rain-streaked window in a traditional Japanese room. Soft diffused natural light from the window, muted earth tones, warm 4500K color temperature. She is reading a letter, her weathered hands visible. Camera: 85mm lens at f/2, eye level, intimate framing. Anamorphic 2.39:1 widescreen, gentle halation, organic film grain. Mood: intimate, quiet, contemplative. Inspired by the visual language of Terrence Malick. Generous negative space.",
+    "quality": "high"
+  },
+  {
+    "id": "D1-character",
+    "scene": "Pixar 3D-角色",
+    "template": "D",
+    "description": "3D熊猫角色",
+    "original": "A Pixar-style 3D rendered adorable panda character wearing a tiny bamboo hat and a red scarf, sitting on a mossy rock in a bamboo forest. Soft dappled light filtering through the bamboo canopy. The panda has large expressive eyes and a friendly smile. Clay-like matte texture, miniaturized tilt-shift feel, toylike and huggable.",
+    "skill": "A Pixar-style 3D rendered adorable panda character wearing a tiny bamboo hat and a red scarf, sitting on a mossy rock in a bamboo forest. Soft dappled light filtering through the bamboo canopy. The panda has large expressive eyes and a friendly smile, rounded proportions, oversized head. Clay-like matte texture, miniaturized tilt-shift feel, toylike and huggable. Environment: miniature bamboo forest with tiny mushrooms and ferns. Style: Pixar 3D, friendly, warm. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "D1-mascot",
+    "scene": "Pixar 3D-吉祥物",
+    "template": "D",
+    "description": "科技公司机器人吉祥物",
+    "original": "A 3D Pixar-style friendly robot mascot for a tech startup. Round body, big LED eyes that look curious, holding a glowing lightbulb. Pastel blue and white color scheme. Standing on a clean white surface with soft studio lighting. The robot looks approachable and smart, like it could be a toy.",
+    "skill": "A Pixar-style 3D rendered friendly robot mascot for a tech startup. Round body, big LED eyes that look curious, holding a glowing lightbulb. Pastel blue and white color scheme. Standing on a clean white surface with soft studio lighting. Rounded proportions, oversized head, clay-like matte texture. The robot looks approachable and smart, toylike. Environment: clean minimal background, soft gradient. Style: Pixar 3D, corporate mascot. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "D2-pet",
+    "scene": "Pixar 3D-宠物",
+    "template": "D",
+    "description": "3D柴犬",
+    "original": "A 3D Pixar-style Shiba Inu dog wearing a tiny detective hat and magnifying glass, standing on a miniature city street. The dog has big curious eyes and a tilted head. Warm afternoon lighting, clay-like texture, tilt-shift miniature feel.",
+    "skill": "A Pixar-style 3D rendered Shiba Inu dog wearing a tiny detective hat and holding a magnifying glass, standing on a miniature city street. Big curious eyes, tilted head, rounded proportions, oversized head. Warm afternoon lighting, clay-like matte texture, miniaturized tilt-shift feel. Environment: miniature city street with tiny cars and buildings. Style: Pixar 3D, playful. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "E1-app",
+    "scene": "App UI-iPhone",
+    "template": "E",
+    "description": "Spotify播放界面",
+    "original": "A highly realistic screenshot of the Spotify app on an iPhone 15 Pro showing a 'Now Playing' screen with album art, playback controls, and a lyrics panel. The device has a Dynamic Island, thin bezels, and a natural titanium frame. Realistic lighting with soft indoor ambient light, slight shadow beneath the device.",
+    "skill": "A high-fidelity UI mockup of the Spotify app on an iPhone 15 Pro, showing a 'Now Playing' screen with album art, playback controls, and a lyrics panel. Device details: Dynamic Island, thin bezels, natural titanium frame, rounded corners. Realistic lighting with soft indoor ambient light, slight shadow beneath the device. Photorealistic device render, sharp screen pixels, no compression artifacts. Style: editorial-magazine product showcase. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "E1-android",
+    "scene": "App UI-Android",
+    "template": "E",
+    "description": "天气App界面",
+    "original": "A realistic screenshot of a weather app on a Samsung Galaxy S24 Ultra showing a 7-day forecast with sunny icons, temperature readings, and a gradient blue background. The phone has thin bezels and a centered punch-hole camera.",
+    "skill": "A high-fidelity UI mockup of a weather app on a Samsung Galaxy S24 Ultra, showing a 7-day forecast with sunny icons, temperature readings, and a gradient blue background. Device details: thin bezels, centered punch-hole camera, titanium frame. Photorealistic render, sharp screen, no artifacts. Style: studio-product, clean showcase. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "F1-data",
+    "scene": "信息图-数据图解",
+    "template": "F",
+    "description": "AI趋势信息图",
+    "original": "Create a professional infographic about 'Top AI Trends in 2026'. Sections: 1. Multimodal AI — brain icon + 95% stat. 2. AI Agents — robot icon + brief explanation. 3. Edge AI — chip icon + bar chart. Footer: 'Source: Industry Report 2026'. Color palette: deep blue, electric cyan, white. Clean sans-serif typography, flat vector style, generous whitespace.",
+    "skill": "A professional infographic titled 'Top AI Trends in 2026'. Section 1: Multimodal AI — brain icon + '95% of AI models will be multimodal by 2027'. Section 2: AI Agents — robot icon + 'Autonomous agents reshape workflows'. Section 3: Edge AI — chip icon + bar chart showing growth. Footer: 'Source: Industry Report 2026'. Color palette: deep blue, electric cyan, white. Typography: clean sans-serif for body, bold geometric for headers. Visual style: flat vector illustrations with subtle shadows, no 3D effects, generous whitespace. All text legible at 100% zoom. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "F1-process",
+    "scene": "信息图-流程图",
+    "template": "F",
+    "description": "供应链流程图",
+    "original": "Create a clean, professional infographic explaining a supply chain management process. Show 5 steps in a horizontal flow: Procurement → Manufacturing → Warehousing → Distribution → Retail. Each step has an icon and a brief description. Use a consistent color scheme of navy blue and orange. Clean sans-serif typography, flat design, white background.",
+    "skill": "A clean, professional infographic explaining a supply chain management process. 5 steps in a horizontal flow: Procurement → Manufacturing → Warehousing → Distribution → Retail. Each step has an icon (factory, truck, warehouse, delivery truck, storefront) and a brief description. Color palette: navy blue primary, orange accent, white background. Typography: clean sans-serif, bold headers. Visual style: flat vector, subtle shadows, generous whitespace, no 3D effects. All text legible at 100% zoom. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "G1-minimal",
+    "scene": "Logo-极简",
+    "template": "G",
+    "description": "科技公司极简Logo",
+    "original": "Create an original, non-infringing logo for a tech company called 'NovaPulse'. The design should be modern, minimal, and professional. Use clean geometric shapes, a sans-serif typeface, and a color palette of electric blue and dark navy. The logo should work at any size, from a favicon to a billboard. Show it on a white background with generous padding.",
+    "skill": "Create an original, non-infringing logo for a tech company called 'NovaPulse'. Modern, minimal, professional design using clean geometric shapes. Sans-serif typeface, electric blue and dark navy color palette. Must be legible at 16px favicon size. White background, generous padding, centered composition. Show the logo clearly without any mockup or context. Constraints: no gradients in the icon mark, no more than 2 colors, no photographic elements. Style: modern tech branding. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "G1-organic",
+    "scene": "Logo-有机",
+    "template": "G",
+    "description": "有机食品品牌Logo",
+    "original": "Design a logo for an organic food brand called 'GreenRoot'. The logo should feature a stylized leaf or plant element integrated with clean typography. Earthy green and warm brown color palette. The design should feel natural, trustworthy, and approachable. Show on a cream background.",
+    "skill": "Create an original, non-infringing logo for an organic food brand called 'GreenRoot'. Feature a stylized leaf or plant element integrated with clean typography. Earthy green and warm brown color palette. Natural, trustworthy, approachable feel. Cream background, centered composition, generous padding. Must work at favicon size. Constraints: no photographic elements, no more than 3 colors, no complex gradients. Style: organic branding. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "H1-saas",
+    "scene": "等轴微缩-SaaS头图",
+    "template": "H",
+    "description": "云计算数据中心微缩",
+    "original": "An isometric miniature 3D scene of a modern data center with server racks, blinking LED lights, cooling systems, and fiber optic cables. The scene has a clean white background with subtle shadows. Cute and detailed, like a technical illustration brought to life. Soft studio lighting, pastel blue and gray color scheme.",
+    "skill": "An isometric miniature 3D scene of a modern data center with server racks, blinking LED lights, cooling systems, and fiber optic cables. Three-axis isometric perspective, equal scale on all axes, 45-degree overhead angle. Cute and detailed, like a technical illustration brought to life. Soft studio lighting, pastel blue and gray color scheme. Clean white background with subtle ground shadows. Style: isometric illustration, clean vector-like rendering. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "H1-city",
+    "scene": "等轴微缩-城市",
+    "template": "H",
+    "description": "东京交叉路口微缩",
+    "original": "An isometric miniature 3D scene of a busy Tokyo intersection with tiny pedestrians, neon signs, and compact cars. Cherry blossom trees line the streets. Detailed and cute, like a diorama. Warm afternoon lighting with long shadows.",
+    "skill": "An isometric miniature 3D scene of a busy Tokyo intersection with tiny pedestrians, neon signs, and compact cars. Cherry blossom trees line the streets. Three-axis isometric perspective, 45-degree overhead angle. Detailed and cute, like a diorama. Warm afternoon lighting from the northwest with long shadows. Pastel color palette with pops of neon pink and blue. Style: isometric miniature, diorama. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "I1-card",
+    "scene": "创意概念-交易卡",
+    "template": "I",
+    "description": "武士交易卡",
+    "original": "A realistic collectible trading card lying on a dark wooden table. The front shows a Japanese samurai in full armor with cherry blossoms, stat bars for Attack, Defense, Speed, and a rarity holographic star icon. The card has a gold foil border and a holographic rainbow sheen catching the light. Dramatic side lighting.",
+    "skill": "A realistic collectible trading card lying on a dark wooden table. Front face shows a Japanese samurai in full armor with cherry blossoms, stat bars (Attack 92, Defense 87, Speed 78), and a rarity holographic star icon. Gold foil border, holographic rainbow sheen catching the light. Card size standard (2.5 x 3.5 inches). Dramatic side lighting from camera left, shallow depth of field focusing on the card face. Style: product photography. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "I2-figure",
+    "scene": "创意概念-人偶吸塑包装",
+    "template": "I",
+    "description": "探险家人偶包装",
+    "original": "A collectible action figure of a female explorer in a blister pack packaging. The figure wears khaki cargo pants, a leather jacket, and carries a compass and map. The backing card has adventure-themed graphics. Mounted on a pegboard display in a toy store with warm retail lighting.",
+    "skill": "A collectible action figure of a female explorer in transparent blister pack packaging. The figure wears khaki cargo pants, a leather jacket, and carries a compass and map. Backing card has adventure-themed graphics with 'EXPLORER SERIES 1' branding. Mounted on a pegboard display in a toy store, warm retail fluorescent lighting from above. Standard action figure scale (6 inches). Style: product photography, toy collector aesthetic. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "I3-comic",
+    "scene": "创意概念-漫画条",
+    "template": "I",
+    "description": "办公室日常漫画条",
+    "original": "A 4-panel comic strip about a programmer's Monday morning. Panel 1: Alarm clock showing 6 AM, person groaning. Panel 2: Coffee cup labeled 'Debug Juice'. Panel 3: Laptop with error messages, person pulling hair. Panel 4: Clock showing 5 PM, person running out the door. Clean line art, pastel colors, humorous tone.",
+    "skill": "A 4-panel comic strip about a programmer's Monday morning. Panel layout: 2x2 grid. Panel 1: Alarm clock showing 6 AM, person groaning in bed. Panel 2: Coffee cup labeled 'Debug Juice' with steam rising. Panel 3: Laptop screen full of red error messages, person pulling hair. Panel 4: Clock showing 5 PM, person running out the door with laptop bag. Clean line art, pastel color palette, humorous cartoon style. Each panel clearly separated by white gutters. Style: webcomic, clean vector illustration. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "I4-panorama",
+    "scene": "创意概念-360全景",
+    "template": "I",
+    "description": "360度全景城市",
+    "original": "A 360-degree panoramic photograph of a futuristic city skyline at golden hour. Reflective glass skyscrapers, flying vehicles, elevated walkways. The image should be in equirectangular projection format. Warm golden light, dramatic clouds, vibrant and detailed.",
+    "skill": "A 360-degree panoramic photograph of a futuristic city skyline at golden hour. Reflective glass skyscrapers, flying vehicles, elevated walkways. Equirectangular projection format (2:1 aspect ratio). Warm golden light from the west, dramatic cumulus clouds, vibrant and detailed. Camera: 16mm ultra-wide lens. Style: cinematic-epic, sci-fi concept art. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "J1-style",
+    "scene": "编辑工作流-风格迁移",
+    "template": "J",
+    "description": "城市照片→赛博朋克风格",
+    "original": "Transform this urban cityscape photograph into a Blade Runner inspired cyberpunk style. Add neon magenta and cyan lighting, holographic billboards, rain-slicked streets reflecting neon, atmospheric fog. Keep the original building architecture and composition intact.",
+    "skill": "Transform the provided urban cityscape photograph into a Blade Runner inspired cyberpunk style. Apply: neon magenta and cyan lighting overlays, holographic billboards, rain-slicked streets reflecting neon, atmospheric volumetric fog. Preserve: original building architecture, street layout, and overall composition. Color grade: push toward teal-orange split with neon accent highlights. Style: cinematic-cyberpunk. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "J1-painting",
+    "scene": "编辑工作流-风格迁移",
+    "template": "J",
+    "description": "风景照→梵高风格",
+    "original": "Transform this landscape photograph into the style of Vincent van Gogh's Starry Night. Apply bold swirling brushstrokes, vibrant blues and yellows, thick impasto texture. Keep the original landscape elements recognizable but reinterpret them through Van Gogh's post-impressionist lens.",
+    "skill": "Transform the provided landscape photograph into the style of Vincent van Gogh's Starry Night. Apply: bold swirling brushstrokes, vibrant cobalt blues and cadmium yellows, thick impasto paint texture, visible brush direction. Preserve: original landscape elements (hills, trees, sky) recognizable but reinterpreted through post-impressionist lens. Style: post-impressionist painting. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "J2-local",
+    "scene": "编辑工作流-局部修改",
+    "template": "J",
+    "description": "室内更换窗帘颜色",
+    "original": "In this living room photograph, change only the curtains from beige to deep navy blue. Keep everything else exactly the same — the furniture, lighting, walls, floor, and decorations. The new curtains should match the same fabric texture and folds as the original.",
+    "skill": "In the provided living room photograph, modify only the curtains: change from beige to deep navy blue. Preserve: all furniture, lighting, walls, floor, decorations, and spatial relationships. The new curtains should maintain the same fabric texture, fold pattern, and light interaction as the originals. Style: maintain original photograph style. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "K1-holiday",
+    "scene": "概念插画-节日卡片",
+    "template": "K",
+    "description": "圣诞卡片插画",
+    "original": "A warm and cozy Christmas card illustration. A family of snowmen wearing scarves and top hats, standing in front of a snow-covered cabin with warm light glowing from the windows. Snow is gently falling. Soft watercolor style with warm golden and cool blue tones. Text area at the top for 'Happy Holidays'.",
+    "skill": "A warm and cozy Christmas card illustration. Three snowmen wearing colorful scarves and top hats, standing in front of a snow-covered log cabin with warm golden light glowing from the windows. Gentle snowfall, soft watercolor style. Color palette: warm golden interior light, cool blue snow, white snowmen, red and green scarf accents. Composition: centered, with space at the top for greeting text. Style: watercolor illustration, children's book warmth. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "K1-story",
+    "scene": "概念插画-故事场景",
+    "template": "K",
+    "description": "童话森林场景",
+    "original": "An illustration of a magical forest clearing at twilight. Fireflies glow among ancient trees, a small wooden bridge over a gentle stream, wildflowers in the foreground. Soft dreamy lighting, watercolor style with rich greens, purples, and golden firefly dots. The scene feels enchanted and peaceful.",
+    "skill": "An illustration of a magical forest clearing at twilight. Fireflies glowing among ancient oak trees, a small arched wooden bridge over a gentle stream, wildflowers (foxglove, bluebells) in the foreground. Soft dreamy ambient light, watercolor style. Color palette: rich forest greens, twilight purples, warm golden firefly dots, cool blue stream reflections. Composition: leading lines from stream to bridge to trees. Style: watercolor storybook illustration. Quality: high.",
+    "quality": "high"
+  },
+  {
+    "id": "K2-emotion",
+    "scene": "概念插画-情感插画",
+    "template": "K",
+    "description": "孤独感情感插画",
+    "original": "An emotional illustration of a person sitting alone on a park bench at dusk, surrounded by falling autumn leaves. A single streetlight casts a warm pool of light. The mood is contemplative and slightly melancholic. Soft painterly style, muted earth tones with warm highlights.",
+    "skill": "An emotional illustration of a person sitting alone on a park bench at dusk, surrounded by falling autumn leaves (maple, oak). A single streetlight casts a warm pool of golden light. Soft painterly style, oil painting texture. Color palette: muted earth tones (ochre, burnt sienna, sage green) with warm golden highlights from the streetlight. Cool blue-purple dusk sky. Composition: single figure centered with generous negative space. Mood: contemplative, slightly melancholic, peaceful solitude. Style: painterly editorial illustration. Quality: high.",
+    "quality": "high"
+  }
+]

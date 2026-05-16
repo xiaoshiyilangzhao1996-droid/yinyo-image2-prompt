@@ -1,0 +1,59 @@
+{
+  "description": "yinyo-image2-prompt v1.2.0 vs GitHub顶级prompt库 PK赛",
+  "opponents": [
+    "songguoxs/gpt4o-image-prompts (500+案例)",
+    "freestylefly/awesome-gpt-image-2 (370+案例)",
+    "peterRooo/awesome-gpt-image-2-prompts (500+精选)"
+  ],
+  "rules": "同一场景，用GitHub上的prompt vs 我们的skill生成的prompt，各自生成图片，Codex盲评",
+  "test_cases": [
+    {
+      "id": "PK1",
+      "scene": "Pixar 3D角色",
+      "description": "一只穿宇航服的柴犬站在月球上",
+      "opponent_prompt": "Full-body 3D caricature of a Shiba Inu wearing a spacesuit standing on the moon, in Pixar/DreamWorks style, featuring expressive large eyes, slightly oversized head, and subtly exaggerated facial features. Realistic skin with soft subsurface scattering, detailed fur, and a gentle warm smile. Smooth polished surfaces with subtle fabric texture on spacesuit. Dynamic pose showing personality, with full body visible and balanced proportions. Soft ambient lighting, warm reddish-orange gradient background. Cinematic quality, high detail, vibrant yet natural colors, stylized charm with balanced realism.",
+      "our_template": "D2-极简",
+      "note": "我们刚优化的大改项，用极简模式PK对手的复杂prompt"
+    },
+    {
+      "id": "PK2",
+      "scene": "Pixar 3D角色",
+      "description": "一个可爱的小女孩抱着一只大橘猫",
+      "opponent_prompt": "3D caricature portrait of a cute little girl hugging a big orange tabby cat, Pixar/DreamWorks style — expressive eyes, slightly oversized head, exaggerated ears & nose, realistic skin shading with soft subsurface scattering, detailed hair, gentle warm smile, smooth polished materials, subtle fabric texture, soft ambient lighting, warm reddish-orange gradient background — balanced realism and stylized charm.",
+      "our_template": "D1-标准",
+      "note": "用标准3行模板PK"
+    },
+    {
+      "id": "PK3",
+      "scene": "概念插画-节日卡片",
+      "description": "一张温馨的圣诞贺卡，圣诞老人坐在壁炉旁看书，旁边有一只打瞌睡的猫",
+      "opponent_prompt": "Create a heartwarming Christmas card illustration. Scene: Santa Claus sitting by a cozy fireplace reading a book, with a sleepy tabby cat curled up beside him. Warm golden firelight illuminates the room, stockings hang on the mantle, snow visible through the frosted window. The scene suggests peace and quiet joy. Mood: cozy, warm, nostalgic. Style: Soft watercolor illustration, gentle warm lighting, textured paper feel, intimate close-up composition, storybook quality. Include ONLY this text: \"Merry Christmas\"",
+      "our_template": "K1-场景卡片",
+      "note": "我们刚优化的大改项"
+    },
+    {
+      "id": "PK4",
+      "scene": "概念插画-故事场景",
+      "description": "一座被藤蔓覆盖的废弃古堡，月光穿过云层照在塔楼上",
+      "opponent_prompt": "A moody gothic illustration of an abandoned castle covered in thick ivy and creeping vines. Moonlight breaks through dark clouds, casting a silver beam onto the highest tower. Broken windows hint at forgotten stories within. Wildflowers push through cracked stone steps. An owl perches silently on a weathered gargoyle. Mood: mysterious, hauntingly beautiful. Style: Dark fantasy illustration, atmospheric moonlight, textured brushwork, cinematic composition.",
+      "our_template": "K2-故事场景",
+      "note": "极简2-3句PK对手的详细描述"
+    },
+    {
+      "id": "PK5",
+      "scene": "App UI",
+      "description": "一个冥想App的首页，深色主题",
+      "opponent_prompt": "A high-fidelity mobile app screenshot, iPhone 15 Pro frame, vertical aspect ratio. The screen shows a meditation app with the following layout: Top: status bar, Header: \"ZenFlow\" in elegant serif font, Main: a calming nature animation with breathing circle taking 70% of the screen, Below: session cards (\"Morning Calm\" 10min, \"Deep Sleep\" 20min, \"Focus Flow\" 15min), Bottom: tab bar with 4 icons. Design language: deep navy and soft lavender, rounded corners, subtle gradients, minimal icons, dark mode.",
+      "our_template": "E-AppUI",
+      "note": "我们的强项场景（2:0大胜），验证模板优势"
+    },
+    {
+      "id": "PK6",
+      "scene": "Logo设计",
+      "description": "一个环保品牌的极简Logo，品牌名EcoLeaf",
+      "opponent_prompt": "Design a minimalist logo for \"EcoLeaf\", an eco-friendly brand. The logo features a stylized leaf shape integrated with the letter E. Clean geometric lines, single continuous stroke weight. Color: forest green (#2D5016) on white background. The leaf form should feel organic yet precise, suggesting sustainability and growth. No gradients, no shadows, perfectly symmetrical. Output as a centered logo mark with the brand name below in clean sans-serif.",
+      "our_template": "G-Logo",
+      "note": "我们的强项场景（2:0大胜），验证模板优势"
+    }
+  ]
+}
